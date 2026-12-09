@@ -67,6 +67,7 @@ p4 = [
 [package.dev-dependencies]
 dev = [
     { name = "pytest" },
+    { name = "ruff" },
 ]
 
 [package.metadata]
@@ -100,7 +101,10 @@ requires-dist = [
 provides-extras = ["p0", "p1", "p2", "p4", "dev"]
 
 [package.metadata.requires-dev]
-dev = [{ name = "pytest", specifier = ">=9.2.0" }]
+dev = [
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
 
 [[package]]
 name = "aiohappyeyeballs"
