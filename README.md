@@ -23,3 +23,37 @@ uv run uvicorn app.main:app --reload --app-dir src
 
 ## Known limitations
 What does not work yet, and what you would do next.
+
+### Baseline Model – TF-IDF + Logistic Regression
+
+**Model architecture**
+- Text vectorization: TF-IDF
+- Lowercase: True
+- Stop words: English
+- N-gram range: (1, 2)
+- Maximum features: 50,000
+- Classifier: Logistic Regression
+- Maximum iterations: 1,000
+- Random state: 42
+
+**Dataset**
+- Training records: 17,059
+- Validation records: 3,656
+- Test records: 3,656
+- Number of categories: 11
+- Normalized-text overlap across splits: 0
+
+**Evaluation Results**
+
+| Metric | Validation | Test |
+|---|---:|---:|
+| Accuracy | 99.48% | 99.64% |
+| Macro F1 | 99.48% | 99.64% |
+
+**Observations**
+- Strong classification performance across all 11 categories.
+- Perfect F1 for CANCEL, CONTACT and FEEDBACK on the test set.
+- SUBSCRIPTION has the lowest recall at 97.32%.
+- No normalized-text overlap between training, validation and test datasets.
+
+**Saved model:** `models/baseline.joblib`
