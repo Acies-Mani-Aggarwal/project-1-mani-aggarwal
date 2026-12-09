@@ -13,3 +13,4 @@ dist/
 
 data/*.csv
 .hf_cache/
+models/
