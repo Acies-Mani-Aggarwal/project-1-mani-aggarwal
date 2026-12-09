@@ -1,4 +1,3 @@
-
 import pandas as pd
 
 df = pd.read_csv("data/train.csv")
@@ -8,10 +7,7 @@ print(df["label"].value_counts().sort_index())
 
 print("\n10 RANDOM MESSAGES PER LABEL")
 for label in sorted(df["label"].unique()):
-    examples = (
-        df[df["label"] == label]
-        .sample(n=10, random_state=42)
-    )
+    examples = df[df["label"] == label].sample(n=10, random_state=42)
 
     print(f"\n{'=' * 70}")
     print(f"LABEL: {label}")

@@ -43,10 +43,7 @@ def calculate_metrics(
                 zero_division=0,
             )
         ),
-        "per_class": {
-            label: report[label]
-            for label in labels
-        },
+        "per_class": {label: report[label] for label in labels},
         "confusion_matrix": matrix.tolist(),
         "labels": list(labels),
     }

@@ -1,4 +1,3 @@
-
 """Download and prepare the Bitext customer support dataset.
 
 Creates:
@@ -45,9 +44,7 @@ def prepare(raw: pd.DataFrame) -> dict[str, pd.DataFrame]:
 
     # Normalize text only for duplicate detection.
     # Original text is preserved for model training.
-    df["normalized_text"] = (
-        df["text"].str.strip().str.lower()
-    )
+    df["normalized_text"] = df["text"].str.strip().str.lower()
 
     # Remove duplicate normalized texts.
     # Previous analysis confirmed zero conflicting labels.
