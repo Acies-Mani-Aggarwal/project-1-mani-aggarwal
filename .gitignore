@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+chroma/
+*.egg-info/
+dist/
+
+data/*.csv
+.hf_cache/
